@@ -2,8 +2,7 @@
 ### 缘起 
 前端项目 - 需要制作一个动画，用来动态展示最新加入的的用户
 
-> 图 --->
-
+![弹幕](https://github.com/jokingzhang/DanmuByReact/tree/master/blog/images/blog-1.jpg)
 
 ### 方案一 - CSS3实现
 
