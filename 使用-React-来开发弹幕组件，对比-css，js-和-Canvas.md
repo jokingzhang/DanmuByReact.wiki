@@ -2,12 +2,12 @@
 ### 缘起 
 前端项目 - 需要制作一个动画，用来动态展示最新加入的的用户
 
-![弹幕](https://github.com/jokingzhang/DanmuByReact/tree/master/blog/images/blog-1.jpg)
+![page-1-](https://user-images.githubusercontent.com/10766546/52911199-a17c1100-32db-11e9-9516-acedeb4de415.png)
 
 ### 方案一 - CSS3实现
 
 #### 实现思路：
-> 图 --->
+![blog-2](https://user-images.githubusercontent.com/10766546/52911168-42b69780-32db-11e9-9759-2fe8726f0739.jpg)
 
 1. 设置一个容器元素，`position`属性为`relative`
 2. 创建弹幕元素，`position`属性为`absolute`
@@ -19,7 +19,7 @@
 
 #### 重绘与回流
 
-> 图: 描述回流，重绘的时间段
+![v2-b2b7c07bd7f5af231cdeaa0c3804a686_1200x500](https://user-images.githubusercontent.com/10766546/52911235-16e7e180-32dc-11e9-8e3d-3e07f7938496.jpg)
 
 **回流** 当Render Tree中部分或全部元素的尺寸、结构、或某些属性发生改变时，浏览器重新渲染部分或全部文档的过程称为回流。
 
@@ -31,7 +31,7 @@ translate是一个绘制样式（这名词我瞎编的），这个样式的变�
 
 translate3D传说因为走的是3D，所以能得到更完整的GPU加速的支持，在GPU中还有贴图缓存等手段帮你优化性能，所以更快
 
-> 图：对比两种动画的性能
+![blog-4](https://user-images.githubusercontent.com/10766546/52911170-434f2e00-32db-11e9-9844-5ceb365e5ea3.jpg)
 
 结论，最好使用 translate 属性来代替 left 属性
 。而且，目前市面上的浏览器对于 CSS3 2D Transforms 的支持是 	92.77%。CSS3 3D Transforms 的支持是 89.84%。包含了主流手机浏览器，可以放心使用
@@ -105,6 +105,10 @@ Konva 官方已经支持了 React 框架，极大的降低了程序的复杂性�
 
 一切都是从一个包含了一系列用户的图层`Konva.Layer`，和舞台对象`Konva.Stage`开始的。这里只需要一个图层，大致结构层次如图：
 
+
+![stage](https://user-images.githubusercontent.com/10766546/52911268-64644e80-32dc-11e9-83f8-c621c373bdfb.png)
+
+
 ##### Konva 动画
 
 要使用Konva创建自定义动画，我们可以使用Konva.Animation构造函数, 这个函数接受两个参数，包括一个必需的动画函数和
@@ -116,6 +120,10 @@ Konva 官方已经支持了 React 框架，极大的降低了程序的复杂性�
 一旦动画被创建，我们可以随时使用start()方法启动它。
 
 这里只需要设定一个定时器，每隔 1500 毫秒根据下一个弹幕元素来创建新的动画，在动画函数里面修改元素的 `X` 值，并在弹幕移除屏幕时，关闭动画即可。
+
+### css, js, canvas 性能对比
+
+![- 001](https://user-images.githubusercontent.com/10766546/52911287-a5f4f980-32dc-11e9-9090-4aa133e8c6c8.jpeg)
 
 
 ### 参考链接
