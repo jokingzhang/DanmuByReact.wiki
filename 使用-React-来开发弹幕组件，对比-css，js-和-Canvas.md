@@ -2,7 +2,7 @@
 ### 缘起 
 前端项目 - 需要制作一个动画，用来动态展示最新加入的的用户
 
-![page-1-](https://user-images.githubusercontent.com/10766546/52911199-a17c1100-32db-11e9-9516-acedeb4de415.png)
+![page-1-](https://user-images.githubusercontent.com/10766546/53630230-906fc000-3c4a-11e9-844d-f7cca165c160.png)
 
 ### 方案一 - CSS3实现
 
@@ -31,7 +31,7 @@ translate是一个绘制样式（这名词我瞎编的），这个样式的变�
 
 translate3D传说因为走的是3D，所以能得到更完整的GPU加速的支持，在GPU中还有贴图缓存等手段帮你优化性能，所以更快
 
-![blog-4](https://user-images.githubusercontent.com/10766546/52911170-434f2e00-32db-11e9-9844-5ceb365e5ea3.jpg)
+![blog-4](https://user-images.githubusercontent.com/10766546/53630108-45ee4380-3c4a-11e9-9a32-a7b67e23dc31.png)
 
 结论，最好使用 translate 属性来代替 left 属性
 。而且，目前市面上的浏览器对于 CSS3 2D Transforms 的支持是 	92.77%。CSS3 3D Transforms 的支持是 89.84%。包含了主流手机浏览器，可以放心使用
